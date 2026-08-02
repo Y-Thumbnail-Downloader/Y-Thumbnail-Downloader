@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>YouTube Thumbnail Downloader - Download HD Thumbnails Free</title>
+
+<meta name="description"
+content="Download YouTube video thumbnails in HD, HQ, SD and Max Resolution instantly for free.">
+
+<meta name="keywords"
+content="YouTube Thumbnail Downloader, HD Thumbnail Downloader, YouTube Thumbnail">
+
+<meta name="author"
+content="NS Code & Capital">
+
+<meta name="theme-color"
+content="#0f172a">
+
+<link rel="stylesheet"
+href="style.css">
+
+<link rel="manifest"
+href="manifest.json">
+
+<link rel="icon"
+href="assets/favicon.png">
+
+</head>
+
+<body>
+
+<!--=========================
+NAVBAR
+==========================-->
+
+<header>
+
+<nav class="navbar">
+
+<div class="logo">
+
+YT Thumbnail
+
+</div>
+
+<ul>
+
+<li><a href="#">Home</a></li>
+
+<li><a href="pages/about.html">About</a></li>
+
+<li><a href="pages/contact.html">Contact</a></li>
+
+<li><a href="pages/privacy.html">Privacy</a></li>
+
+<li><a href="pages/terms.html">Terms</a></li>
+
+</ul>
+
+</nav>
+
+</header>
+
+<!--=========================
+HERO
+==========================-->
+
+<section class="hero">
+
+<h1>
+
+Download YouTube Thumbnails
+In HD Quality
+
+</h1>
+
+<p>
+
+Paste any YouTube video link below
+and download thumbnails instantly.
+
+</p>
+
+<div class="search-box">
+
+<input
+
+type="text"
+
+id="url"
+
+placeholder="Paste YouTube URL Here...">
+
+<button
+
+onclick="getThumbnail()">
+
+Download
+
+</button>
+
+</div>
+
+</section>
+
+<!--=========================
+PREVIEW
+==========================-->
+
+<section class="preview-section">
+
+<div class="card">
+
+<h2>
+
+Thumbnail Preview
+
+</h2>
+
+<img
+
+id="thumbnail"
+
+src="https://placehold.co/1280x720/111827/ffffff?text=Thumbnail+Preview"
+
+alt="Thumbnail Preview">
+
+<div class="download-buttons">
+
+<button id="maxBtn">
+
+Max HD
+
+</button>
+
+<button id="hqBtn">
+
+HQ
+
+</button>
+
+<button id="mqBtn">
+
+MQ
+
+</button>
+
+<button id="sdBtn">
+
+SD
+
+</button>
+
+<button id="defaultBtn">
+
+Default
+
+</button>
+
+</div>
+
+<button
+
+class="copy-btn"
+
+onclick="copyThumbnailURL()">
+
+Copy Thumbnail Link
+
+</button>
+
+</div>
+
+</section><!--=========================
+FEATURES
+==========================-->
+
+<section class="features">
+
+<h2>Why Choose Our Tool?</h2>
+
+<div class="feature-grid">
+
+<div class="feature-card">
+<h3>⚡ Lightning Fast</h3>
+<p>Download YouTube thumbnails in seconds without waiting.</p>
+</div>
+
+<div class="feature-card">
+<h3>🖼 Max HD Quality</h3>
+<p>Supports Max Resolution, HD, HQ, MQ, SD and Default images.</p>
+</div>
+
+<div class="feature-card">
+<h3>📱 Responsive Design</h3>
+<p>Perfect experience on Mobile, Tablet and Desktop.</p>
+</div>
+
+<div class="feature-card">
+<h3>🔒 Safe & Secure</h3>
+<p>No login, no registration and completely free to use.</p>
+</div>
+
+</div>
+
+</section>
+
+<!--=========================
+HOW TO USE
+==========================-->
+
+<section class="features">
+
+<h2>How To Use</h2>
+
+<div class="feature-grid">
+
+<div class="feature-card">
+<h3>1️⃣ Copy URL</h3>
+<p>Copy any YouTube video or Shorts link.</p>
+</div>
+
+<div class="feature-card">
+<h3>2️⃣ Paste Link</h3>
+<p>Paste the copied URL into the search box.</p>
+</div>
+
+<div class="feature-card">
+<h3>3️⃣ Click Download</h3>
+<p>Press the Download button to load the thumbnail.</p>
+</div>
+
+<div class="feature-card">
+<h3>4️⃣ Save Image</h3>
+<p>Choose your preferred quality and save it.</p>
+</div>
+
+</div>
+
+</section>
+
+<!--=========================
+STATISTICS
+==========================-->
+
+<section class="features">
+
+<h2>Our Numbers</h2>
+
+<div class="feature-grid">
+
+<div class="feature-card">
+<h3>100%</h3>
+<p>Free Forever</p>
+</div>
+
+<div class="feature-card">
+<h3>HD</h3>
+<p>Maximum Resolution Support</p>
+</div>
+
+<div class="feature-card">
+<h3>24×7</h3>
+<p>Available Anytime</p>
+</div>
+
+<div class="feature-card">
+<h3>∞</h3>
+<p>Unlimited Downloads</p>
+</div>
+
+</div>
+
+</section>
+
+<!--=========================
+FAQ
+==========================-->
+
+<section class="faq">
+
+<h2>Frequently Asked Questions</h2>
+
+<div class="faq-item">
+<h3>Is this tool free?</h3>
+<p>Yes. This tool is completely free to use.</p>
+</div>
+
+<div class="faq-item">
+<h3>Can I download HD thumbnails?</h3>
+<p>Yes, you can download Max HD, HQ, MQ, SD and Default thumbnails.</p>
+</div>
+
+<div class="faq-item">
+<h3>Does it support YouTube Shorts?</h3>
+<p>Yes, it supports normal videos as well as YouTube Shorts links.</p>
+</div>
+
+<div class="faq-item">
+<h3>Do I need an account?</h3>
+<p>No. You don't need to sign up or log in.</p>
+</div>
+
+</section><!--=========================
+CALL TO ACTION
+==========================-->
+
+<section class="features">
+
+<h2>Ready to Download?</h2>
+
+<p style="text-align:center;max-width:700px;margin:20px auto;color:#cbd5e1;">
+Paste any YouTube Video or Shorts URL above and download the thumbnail instantly in your preferred quality.
+</p>
+
+<div style="text-align:center;margin-top:30px;">
+
+<a href="#"
+style="
+display:inline-block;
+padding:15px 35px;
+background:#2563eb;
+color:white;
+text-decoration:none;
+border-radius:12px;
+font-weight:bold;
+transition:.3s;
+">
+
+Start Downloading
+
+</a>
+
+</div>
+
+</section>
+
+<!--=========================
+FOOTER
+==========================-->
+
+<footer>
+
+<div class="footer-container">
+
+<div class="footer-logo">
+
+<h2>YouTube Thumbnail Downloader</h2>
+
+<p>
+
+Fast • Secure • Free
+
+</p>
+
+</div>
+
+<div class="footer-links">
+
+<a href="index.html">Home</a>
+
+<a href="pages/about.html">About</a>
+
+<a href="pages/contact.html">Contact</a>
+
+<a href="pages/privacy.html">Privacy Policy</a>
+
+<a href="pages/terms.html">Terms & Conditions</a>
+
+</div>
+
+<div class="footer-copy">
+
+<p>
+
+© 2026 YouTube Thumbnail Downloader.
+All Rights Reserved.
+
+</p>
+
+</div>
+
+</div>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
